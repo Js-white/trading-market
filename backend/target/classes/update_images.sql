@@ -1,0 +1,26 @@
+-- 更新商品图片链接
+UPDATE products SET images = 'https://picsum.photos/id/1/400/300' WHERE id = 1;
+UPDATE products SET images = 'https://picsum.photos/id/20/400/300' WHERE id = 2;
+UPDATE products SET images = 'https://picsum.photos/id/24/400/300' WHERE id = 3;
+UPDATE products SET images = 'https://picsum.photos/id/42/400/300' WHERE id = 4;
+UPDATE products SET images = 'https://picsum.photos/id/21/400/300' WHERE id = 5;
+UPDATE products SET images = 'https://picsum.photos/id/24/400/300' WHERE id = 6;
+UPDATE products SET images = 'https://picsum.photos/id/36/400/300' WHERE id = 7;
+UPDATE products SET images = 'https://picsum.photos/id/96/400/300' WHERE id = 8;
+UPDATE products SET images = 'https://picsum.photos/id/30/400/300' WHERE id = 9;
+UPDATE products SET images = 'https://picsum.photos/id/25/400/300' WHERE id = 10;
+UPDATE products SET images = 'https://picsum.photos/id/43/400/300' WHERE id = 11;
+UPDATE products SET images = 'https://picsum.photos/id/48/400/300' WHERE id = 12;
+UPDATE products SET images = 'https://picsum.photos/id/96/400/300' WHERE id = 13;
+UPDATE products SET images = 'https://picsum.photos/id/48/400/300' WHERE id = 14;
+UPDATE products SET images = 'https://picsum.photos/id/24/400/300' WHERE id = 15;
+UPDATE products SET images = 'https://picsum.photos/id/3/400/300' WHERE id = 16;
+UPDATE products SET images = 'https://picsum.photos/id/14/400/300' WHERE id = 17;
+UPDATE products SET images = 'https://picsum.photos/id/4/400/300' WHERE id = 18;
+UPDATE products SET images = 'https://picsum.photos/id/10/400/300' WHERE id = 19;
+UPDATE products SET images = 'https://picsum.photos/id/25/400/300' WHERE id = 20;
+UPDATE products SET images = 'https://picsum.photos/id/21/400/300' WHERE id = 21;
+UPDATE products SET images = 'https://picsum.photos/id/28/400/300' WHERE id = 22;
+UPDATE products SET images = 'https://picsum.photos/id/48/400/300' WHERE id = 23;
+UPDATE products SET images = 'https://picsum.photos/id/29/400/300' WHERE id = 24;
+UPDATE products SET images = 'https://picsum.photos/id/36/400/300' WHERE id = 25;
